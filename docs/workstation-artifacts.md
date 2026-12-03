@@ -23,8 +23,26 @@ Press Ctrl-L to focus the right pane and Ctrl-H to return to the left.
 
 ## Other material in the project inventory
 
-The project owner's inventory also lists Bash and Zsh profiles, a pre-Oh My Zsh backup, Termux:API and X11 package archives, and Kali Linux Essentials exercise materials. Specific shell aliases and WSL, PowerShell, Neovim, Nextcloud, Ollama and rclone settings still need matching source files for a configuration-level walkthrough.
+The project owner's inventory also lists Bash and Zsh profiles, a pre-Oh My Zsh backup, Termux:API and X11 package archives, and Kali Linux Essentials exercise materials. Zsh aliases and WSL, PowerShell, Neovim, Nextcloud, Ollama and rclone settings still need matching source files for a configuration-level walkthrough.
 
 ## Choosing tools for large data files
 
 The April 26, 2026 archive points to a worksheet titled *Open Source Tools for Large Data*. It compares VSCodium, Emacs with Evil, VisiData, and Notepad++ across tree navigation, Vim-style keys, and handling large CSV and JSON files. The worksheet favors VisiData for CSV exploration and VSCodium for JSON formatting. These are recorded tool-selection criteria. The worksheet contains no benchmark measurements or installation logs.
+
+
+## Bash profile recovered from a June 2025 transcript
+
+On June 14, 2025, the user pasted a Bash startup profile into a Copilot conversation. Two activity exports contain the same message. The following settings are transcribed from that historical snapshot:
+
+```bash
+HISTCONTROL=ignoreboth
+shopt -s histappend
+HISTSIZE=1000
+HISTFILESIZE=2000
+shopt -s checkwinsize
+alias ll='ls -l'
+alias la='ls -A'
+alias l='ls -CF'
+```
+
+A separate terminal excerpt records a failed attempt to source the profile because a referenced startup file could not be found. The pasted configuration also contains a misspelled Python alias (`pyhton3`). These records document the configuration and troubleshooting at the time; they do not establish a later fix or the current contents of the profile.
